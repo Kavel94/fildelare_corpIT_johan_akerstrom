@@ -1,3 +1,5 @@
+Om Preview är aktiverad, Välj fliken Code på GitHub för att se listan med radnummer och ett kommando per rad.
+
 vagrant validate	        Kontrollerar konfigurationen i Vagrantfile.
 vagrant up	                Skapar och startar maskinerna, eller startar befintliga.
 vagrant status	            Visar maskinernas status.
