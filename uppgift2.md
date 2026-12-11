@@ -5,7 +5,7 @@ Målet här är att skapa tre virtuella maskiner på min windows-dator med hjäl
 ## Installation - Värddator
 
 Jag började med att installera Vagrant på min värddator med Windows. VirtualBox finns redan installerat sedan tidigare. 
-Installationen gjorde jag via Git Bash i Warp med följande kommando: winget install --id Hashicorp.Vagrant --exact
+Installationen gjorde jag via Git Bash i Warp med följande kommando: `winget install --id Hashicorp.Vagrant --exact`
 
 LLM-användning: Här använde jag ChatGPT för att fråga vilket kommando jag kunde använda för att installera Vagrant på Windows 
 via Warp med Git Bash. 
@@ -51,9 +51,21 @@ Resultatet visade att jag var inloggad på `nfs-server-iac` och att nätverkskor
 Slutligen testade jag nätverkskontakten från servern genom att köra `ping -c 3 192.168.56.50` och `ping -c 3 192.168.56.51`.
 Båda klienterna svarade på 3 av 3 paket och jag fick verifierat att alla tre maskiner kördes och att servern kunde nå båda klienterna på det privata nätverket. Tjoho, allting fungerar som det ska! :)
 
+## Avsluta
+
+För att stänga ned maskinerna kör jag `vagrant destroy` och väljer yes för att radera maskinerna som skapades.
+
+## Bilagor
+
+Vagrant status visas att servern och båda klienterna körs
+
 ![Vagrant status visar att servern och båda klienterna körs](./bilder/vagrant_status.png)
 
+Servern och klienterna som spinnas upp av vargant syns även här i VirtualBox.
+
 ![De tre virtuella maskinerna i VirtualBox](./bilder/VirtualBox_status.png)
+
+Här nedan visas SSH-inloggning till den maskin som agerar server samt pingtest för att visa anslutningen till klienterna.
 
 ![SSH-inloggning på servern och ping till båda klienterna med 0 % paketförlust](./bilder/Vagrant_ssh_hostname_ping.png)
 
