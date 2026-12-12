@@ -48,6 +48,22 @@ Utskriften visade att klientens lokala monteringspunkt var kopplad till `192.168
 
 Även här blev det tjohoo, success! :)
 
+## Felsökning av skrivbehörighet
+
+När jag försökte skapa filen `testdokument.txt` från klient 2 fick jag felmeddelandet `Permission denied`.
+Med `findmnt --mountpoint /mnt/corpIT_Fildelare` såg jag att monteringen innehåller rw som innebär att NFS tillåter skrivning.
+Däremot behöver användarkontot `vagrant` också skrivbehörighet i katalogen på servern.
+
+I det här fallet löste jag problemet enkelt tack vare att jag använder kontot `vagrant` på alla tre maskiner.
+Då kunde jag köra `sudo chown vagrant /srv/nfs/corpIT_Fildelare` på servern. Där `chown`= change owner.
+
+På ett riktigt företag hade jag kunnat behålla `root` som ägare av mappen. I `/etc/exports` hade jag angett vilka datorer som får 
+ansluta till delningen, precis som jag har gjort nu i labben med klienternas IP-adresser.
+
+För att styra vilka anställda som får skapa filer hade jag kunnat ge en grupp skrivbehörighet till mappen på servern.
+Varje anställds användarkonto som ska ha behörighet läggs då till i gruppen. 
+Då går det att logga in med ett eget konto och skriva i mappen från en godkänd dator.
+
 ## Bilagor och användbara källor'
 
 Jag har sökt information för hur jag skulle konfigurera serverns export konfigurationsfil `/etc/exports` samt hur jag ska montera delningen på klienterna här:
