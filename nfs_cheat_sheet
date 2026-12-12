@@ -1,0 +1,17 @@
+Om Preview är aktiverad, Välj fliken Code på GitHub för att se listan med radnummer och ett kommando per rad.
+
+Starta NFS-tjänsten	      sudo systemctl start nfs-server
+
+Stoppa NFS-tjänsten	      sudo systemctl stop nfs-server
+
+Se om tjänsten kör	      systemctl is-active nfs-server
+
+Starta tjänsten nu och 
+automatiskt vid uppstart	sudo systemctl enable --now nfs-server
+
+Läsa in ändringar i 
+/etc/exports	            sudo exportfs -ra
+
+Visa vilka mappar som 
+delas ut och till vilka 
+klienter	                sudo exportfs -v
