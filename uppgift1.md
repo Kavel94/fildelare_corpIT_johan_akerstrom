@@ -64,7 +64,7 @@ För att styra vilka anställda som får skapa filer hade jag kunnat ge en grupp
 Varje anställds användarkonto som ska ha behörighet läggs då till i gruppen. 
 Då går det att logga in med ett eget konto och skriva i mappen från en godkänd dator.
 
-## Bilagor och användbara källor'
+## Bilagor och användbara källor
 
 Jag har sökt information för hur jag skulle konfigurera serverns export konfigurationsfil `/etc/exports` samt hur jag ska montera delningen på klienterna här:
 
