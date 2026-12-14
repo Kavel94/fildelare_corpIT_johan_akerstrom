@@ -1,0 +1,33 @@
+# Fildelaren – CorpIT
+
+## Bakgrund och syfte
+Företaget CorpIT har valt att fasa ut Microsofts produkter för att öka sin IT-suveränitet. 
+Som en del av detta arbete vill företaget ersätta OneDrive med en intern lösning för fildelning.
+
+Syftet med denna laboration är att sätta upp en intern fildelning med hjälp av Oracle Linux och NFS.
+
+## Infrastruktur
+Med hjälp av Vagrant och VirtualBox har jag skapat tre virtuella maskiner med Oracle Linux 10.
+
+Värdnamn	    IP-adress	    Funktion
+
+nfs-server-iac	192.168.56.10	NFS-server
+
+nfs-client-iac	192.168.56.50	NFS-klient
+
+nfs-client2-iac	192.168.56.51	NFS-klient
+
+![De tre virtuella maskinerna i VirtualBox](./bilder/vagrant_status.png)
+
+## Fildelning med NFS
+
+På servern har jag skapat en delad katalog som båda klienterna har läs- och skrivbehörighet till.
+*  Serverns katalog  `/srv/nfs/corpIT_Fildelare`
+*  Klienternas monteringspunkt  `/mnt/corpIT_Fildelare`
+
+Jag kanske ska lägga in en screenshot här?
+
+## Dokumentation
+För en mer detaljerad beskrivning av hur jag har genomfört respektive uppgift, se nedanstående dokumentation.
+
+Länkar kommer..
