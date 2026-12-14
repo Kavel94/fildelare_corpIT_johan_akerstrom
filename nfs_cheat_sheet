@@ -1,5 +1,3 @@
-Om Preview är aktiverad, Välj fliken Code på GitHub för att se listan med radnummer och ett kommando per rad.
-
 Starta NFS-tjänsten	      sudo systemctl start nfs-server
 
 Stoppa NFS-tjänsten	      sudo systemctl stop nfs-server
