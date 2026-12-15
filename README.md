@@ -42,5 +42,5 @@ Filer som skapas från någon av maskinerna blir tillgängliga och redigerbara p
 ## Dokumentation
 För en mer detaljerad beskrivning av hur jag har genomfört respektive uppgift, se nedanstående dokumentation.
 
-- [Uppgift 1 – NFS-server och Linuxklienter](uppgift1.md)
-- [Uppgift 2 – Vagrant](uppgift2.md)
+- [Uppgift 1 – NSF - Sätt upp intern Fildelning](uppgift1.md)
+- [Uppgift 2 – Spinna upp VM:s med Vagrant](uppgift2.md)
