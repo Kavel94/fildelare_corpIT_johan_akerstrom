@@ -13,3 +13,18 @@ Läsa in ändringar i
 Visa vilka mappar som 
 delas ut och till vilka 
 klienter	                sudo exportfs -v
+
+
+### Kontrollera NFS-monteringar på klienten
+
+`findmnt -t nfs,nfs4 -o SOURCE,TARGET,FSTYPE`
+
+Visar samtliga NFS-monteringar på klienten där:
+
+- `findmnt` = Find mounts
+- `-t` = Types, filtrerar på filsystemstyp
+- `-o` = Output, väljer vilka kolumner som visas
+- `SOURCE` = Serverns adress och exporterade katalog
+- `TARGET` = Klientens lokala monteringspunkt
+- `FSTYPE` = Filsystemstyp
+
