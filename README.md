@@ -9,13 +9,11 @@ Syftet med denna laboration är att sätta upp en intern fildelning med hjälp a
 ## Infrastruktur
 Med hjälp av Vagrant och VirtualBox har jag skapat tre virtuella maskiner med Oracle Linux 10.
 
-Värdnamn	    IP-adress	    Funktion
-
-nfs-server-iac	192.168.56.10	NFS-server
-
-nfs-client-iac	192.168.56.50	NFS-klient
-
-nfs-client2-iac	192.168.56.51	NFS-klient
+|       Värdnamn    |       IP-adress   |  Funktion     |
+|-------------------|-------------------|---------------|
+|   nfs-server-iac  |	192.168.56.10   |  NFS-server   |
+|   nfs-client-iac  |	192.168.56.50   |  NFS-klient   |
+|   nfs-client2-iac |	192.168.56.51   |  NFS-klient   |
 
 ![De tre virtuella maskinerna i VirtualBox](./bilder/vagrant_status.png)
 
@@ -31,16 +29,18 @@ Nedan visas vilka klienter som servern exporterar den delade katalogen till samt
 
 ![exportfs](./bilder/exportfs.png)
 
-### Client 1
+### Klient 1
 
 ![findmnt](./bilder/findmnt_client1.png)
         
-### Client 2
+### Klient 2
 
 ![findmnt](./bilder/findmnt_client2.png)
 
+Filer som skapas från någon av maskinerna blir tillgängliga och redigerbara på samtliga tre maskiner.
 
 ## Dokumentation
 För en mer detaljerad beskrivning av hur jag har genomfört respektive uppgift, se nedanstående dokumentation.
 
-Länkar kommer..
+- [Uppgift 1 – NFS-server och Linuxklienter](uppgift1.md)
+- [Uppgift 2 – Vagrant](uppgift2.md)
