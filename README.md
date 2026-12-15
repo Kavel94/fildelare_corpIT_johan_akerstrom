@@ -33,11 +33,11 @@ Nedan visas vilka klienter som servern exporterar den delade katalogen till samt
 
 ### Client 1
 
-![findmnt](.bilder/findmnt_client1.png)
-
+![findmnt](./bilder/findmnt_client1.png)
+        
 ### Client 2
 
-![findmnt](.bilder/findmnt_client2.png)
+![findmnt](./bilder/findmnt_client2.png)
 
 
 ## Dokumentation
