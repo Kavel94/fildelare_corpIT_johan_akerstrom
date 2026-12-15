@@ -15,6 +15,8 @@ Med hjälp av Vagrant och VirtualBox har jag skapat tre virtuella maskiner med O
 |   nfs-client-iac  |	192.168.56.50   |  NFS-klient   |
 |   nfs-client2-iac |	192.168.56.51   |  NFS-klient   |
 
+Skärmbilden nedan visar att maskinerna är skapade och aktiva/Running.
+
 ![De tre virtuella maskinerna i VirtualBox](./bilder/vagrant_status.png)
 
 ## Fildelning med NFS
