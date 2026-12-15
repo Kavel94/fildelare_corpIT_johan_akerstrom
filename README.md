@@ -25,7 +25,20 @@ På servern har jag skapat en delad katalog som båda klienterna har läs- och s
 *  Serverns katalog  `/srv/nfs/corpIT_Fildelare`
 *  Klienternas monteringspunkt  `/mnt/corpIT_Fildelare`
 
-Jag kanske ska lägga in en screenshot här?
+Nedan visas vilka klienter som servern exporterar den delade katalogen till samt hur båda klienterna har monterat katalogen via NFS.
+
+### Server
+
+![exportfs](./bilder/exportfs.png)
+
+### Client 1
+
+![findmnt](.bilder/findmnt_client1.png)
+
+### Client 2
+
+![findmnt](.bilder/findmnt_client2.png)
+
 
 ## Dokumentation
 För en mer detaljerad beskrivning av hur jag har genomfört respektive uppgift, se nedanstående dokumentation.
